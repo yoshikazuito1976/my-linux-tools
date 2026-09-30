@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "/home/siwuser/.local/bin:/home/siwuser/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/home/siwuser/testbin" | tr ":" "\n"
+echo $PATH | tr ":" "\n"
